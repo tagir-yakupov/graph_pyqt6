@@ -1,0 +1,273 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<root>
+  <row>
+    <_xml_version_1_0_encoding_UTF_8_>&lt;ui version="4.0"&gt;</_xml_version_1_0_encoding_UTF_8_>
+  </row>
+  <row>
+    <_xml_version_1_0_encoding_UTF_8_>&lt;class&gt;MainWindow&lt;/class&gt;</_xml_version_1_0_encoding_UTF_8_>
+  </row>
+  <row>
+    <_xml_version_1_0_encoding_UTF_8_>&lt;widget class="QMainWindow" name="MainWindow"&gt;</_xml_version_1_0_encoding_UTF_8_>
+  </row>
+  <row>
+    <_xml_version_1_0_encoding_UTF_8_>&lt;property name="geometry"&gt;</_xml_version_1_0_encoding_UTF_8_>
+  </row>
+  <row>
+    <_xml_version_1_0_encoding_UTF_8_>&lt;rect&gt;</_xml_version_1_0_encoding_UTF_8_>
+  </row>
+  <row>
+    <_xml_version_1_0_encoding_UTF_8_>&lt;x&gt;0&lt;/x&gt;</_xml_version_1_0_encoding_UTF_8_>
+  </row>
+  <row>
+    <_xml_version_1_0_encoding_UTF_8_>&lt;y&gt;0&lt;/y&gt;</_xml_version_1_0_encoding_UTF_8_>
+  </row>
+  <row>
+    <_xml_version_1_0_encoding_UTF_8_>&lt;width&gt;800&lt;/width&gt;</_xml_version_1_0_encoding_UTF_8_>
+  </row>
+  <row>
+    <_xml_version_1_0_encoding_UTF_8_>&lt;height&gt;600&lt;/height&gt;</_xml_version_1_0_encoding_UTF_8_>
+  </row>
+  <row>
+    <_xml_version_1_0_encoding_UTF_8_>&lt;/rect&gt;</_xml_version_1_0_encoding_UTF_8_>
+  </row>
+  <row>
+    <_xml_version_1_0_encoding_UTF_8_>&lt;/property&gt;</_xml_version_1_0_encoding_UTF_8_>
+  </row>
+  <row>
+    <_xml_version_1_0_encoding_UTF_8_>&lt;property name="windowTitle"&gt;</_xml_version_1_0_encoding_UTF_8_>
+  </row>
+  <row>
+    <_xml_version_1_0_encoding_UTF_8_>&lt;string&gt;График функции&lt;/string&gt;</_xml_version_1_0_encoding_UTF_8_>
+  </row>
+  <row>
+    <_xml_version_1_0_encoding_UTF_8_>&lt;/property&gt;</_xml_version_1_0_encoding_UTF_8_>
+  </row>
+  <row>
+    <_xml_version_1_0_encoding_UTF_8_>&lt;widget class="QWidget" name="centralwidget"&gt;</_xml_version_1_0_encoding_UTF_8_>
+  </row>
+  <row>
+    <_xml_version_1_0_encoding_UTF_8_>&lt;layout class="QVBoxLayout" name="verticalLayout"&gt;</_xml_version_1_0_encoding_UTF_8_>
+  </row>
+  <row>
+    <_xml_version_1_0_encoding_UTF_8_>&lt;item&gt;</_xml_version_1_0_encoding_UTF_8_>
+  </row>
+  <row>
+    <_xml_version_1_0_encoding_UTF_8_>&lt;layout class="QHBoxLayout" name="horizontalLayout"&gt;</_xml_version_1_0_encoding_UTF_8_>
+  </row>
+  <row>
+    <_xml_version_1_0_encoding_UTF_8_>&lt;item&gt;</_xml_version_1_0_encoding_UTF_8_>
+  </row>
+  <row>
+    <_xml_version_1_0_encoding_UTF_8_>&lt;widget class="QLabel" name="label_func"&gt;</_xml_version_1_0_encoding_UTF_8_>
+  </row>
+  <row>
+    <_xml_version_1_0_encoding_UTF_8_>&lt;property name="text"&gt;</_xml_version_1_0_encoding_UTF_8_>
+  </row>
+  <row>
+    <_xml_version_1_0_encoding_UTF_8_>&lt;string&gt;f(x):&lt;/string&gt;</_xml_version_1_0_encoding_UTF_8_>
+  </row>
+  <row>
+    <_xml_version_1_0_encoding_UTF_8_>&lt;/property&gt;</_xml_version_1_0_encoding_UTF_8_>
+  </row>
+  <row>
+    <_xml_version_1_0_encoding_UTF_8_>&lt;/widget&gt;</_xml_version_1_0_encoding_UTF_8_>
+  </row>
+  <row>
+    <_xml_version_1_0_encoding_UTF_8_>&lt;/item&gt;</_xml_version_1_0_encoding_UTF_8_>
+  </row>
+  <row>
+    <_xml_version_1_0_encoding_UTF_8_>&lt;item&gt;</_xml_version_1_0_encoding_UTF_8_>
+  </row>
+  <row>
+    <_xml_version_1_0_encoding_UTF_8_>&lt;widget class="QLineEdit" name="lineEdit_formula"&gt;</_xml_version_1_0_encoding_UTF_8_>
+  </row>
+  <row>
+    <_xml_version_1_0_encoding_UTF_8_>&lt;property name="placeholderText"&gt;</_xml_version_1_0_encoding_UTF_8_>
+  </row>
+  <row>
+    <_xml_version_1_0_encoding_UTF_8_>&lt;string&gt;sin(x)</_xml_version_1_0_encoding_UTF_8_>
+  </row>
+  <row>
+    <_xml_version_1_0_encoding_UTF_8_>&lt;/property&gt;</_xml_version_1_0_encoding_UTF_8_>
+  </row>
+  <row>
+    <_xml_version_1_0_encoding_UTF_8_>&lt;/widget&gt;</_xml_version_1_0_encoding_UTF_8_>
+  </row>
+  <row>
+    <_xml_version_1_0_encoding_UTF_8_>&lt;/item&gt;</_xml_version_1_0_encoding_UTF_8_>
+  </row>
+  <row>
+    <_xml_version_1_0_encoding_UTF_8_>&lt;item&gt;</_xml_version_1_0_encoding_UTF_8_>
+  </row>
+  <row>
+    <_xml_version_1_0_encoding_UTF_8_>&lt;widget class="QLabel" name="label_from"&gt;</_xml_version_1_0_encoding_UTF_8_>
+  </row>
+  <row>
+    <_xml_version_1_0_encoding_UTF_8_>&lt;property name="text"&gt;</_xml_version_1_0_encoding_UTF_8_>
+  </row>
+  <row>
+    <_xml_version_1_0_encoding_UTF_8_>&lt;string&gt;От:&lt;/string&gt;</_xml_version_1_0_encoding_UTF_8_>
+  </row>
+  <row>
+    <_xml_version_1_0_encoding_UTF_8_>&lt;/property&gt;</_xml_version_1_0_encoding_UTF_8_>
+  </row>
+  <row>
+    <_xml_version_1_0_encoding_UTF_8_>&lt;/widget&gt;</_xml_version_1_0_encoding_UTF_8_>
+  </row>
+  <row>
+    <_xml_version_1_0_encoding_UTF_8_>&lt;/item&gt;</_xml_version_1_0_encoding_UTF_8_>
+  </row>
+  <row>
+    <_xml_version_1_0_encoding_UTF_8_>&lt;item&gt;</_xml_version_1_0_encoding_UTF_8_>
+  </row>
+  <row>
+    <_xml_version_1_0_encoding_UTF_8_>&lt;widget class="QLineEdit" name="lineEdit_start"&gt;</_xml_version_1_0_encoding_UTF_8_>
+  </row>
+  <row>
+    <_xml_version_1_0_encoding_UTF_8_>&lt;property name="text"&gt;</_xml_version_1_0_encoding_UTF_8_>
+  </row>
+  <row>
+    <_xml_version_1_0_encoding_UTF_8_>&lt;string&gt;-10&lt;/string&gt;</_xml_version_1_0_encoding_UTF_8_>
+  </row>
+  <row>
+    <_xml_version_1_0_encoding_UTF_8_>&lt;/property&gt;</_xml_version_1_0_encoding_UTF_8_>
+  </row>
+  <row>
+    <_xml_version_1_0_encoding_UTF_8_>&lt;property name="maximumWidth"&gt;</_xml_version_1_0_encoding_UTF_8_>
+  </row>
+  <row>
+    <_xml_version_1_0_encoding_UTF_8_>&lt;number&gt;80&lt;/number&gt;</_xml_version_1_0_encoding_UTF_8_>
+  </row>
+  <row>
+    <_xml_version_1_0_encoding_UTF_8_>&lt;/property&gt;</_xml_version_1_0_encoding_UTF_8_>
+  </row>
+  <row>
+    <_xml_version_1_0_encoding_UTF_8_>&lt;/widget&gt;</_xml_version_1_0_encoding_UTF_8_>
+  </row>
+  <row>
+    <_xml_version_1_0_encoding_UTF_8_>&lt;/item&gt;</_xml_version_1_0_encoding_UTF_8_>
+  </row>
+  <row>
+    <_xml_version_1_0_encoding_UTF_8_>&lt;item&gt;</_xml_version_1_0_encoding_UTF_8_>
+  </row>
+  <row>
+    <_xml_version_1_0_encoding_UTF_8_>&lt;widget class="QLabel" name="label_to"&gt;</_xml_version_1_0_encoding_UTF_8_>
+  </row>
+  <row>
+    <_xml_version_1_0_encoding_UTF_8_>&lt;property name="text"&gt;</_xml_version_1_0_encoding_UTF_8_>
+  </row>
+  <row>
+    <_xml_version_1_0_encoding_UTF_8_>&lt;string&gt;До:&lt;/string&gt;</_xml_version_1_0_encoding_UTF_8_>
+  </row>
+  <row>
+    <_xml_version_1_0_encoding_UTF_8_>&lt;/property&gt;</_xml_version_1_0_encoding_UTF_8_>
+  </row>
+  <row>
+    <_xml_version_1_0_encoding_UTF_8_>&lt;/widget&gt;</_xml_version_1_0_encoding_UTF_8_>
+  </row>
+  <row>
+    <_xml_version_1_0_encoding_UTF_8_>&lt;/item&gt;</_xml_version_1_0_encoding_UTF_8_>
+  </row>
+  <row>
+    <_xml_version_1_0_encoding_UTF_8_>&lt;item&gt;</_xml_version_1_0_encoding_UTF_8_>
+  </row>
+  <row>
+    <_xml_version_1_0_encoding_UTF_8_>&lt;widget class="QLineEdit" name="lineEdit_end"&gt;</_xml_version_1_0_encoding_UTF_8_>
+  </row>
+  <row>
+    <_xml_version_1_0_encoding_UTF_8_>&lt;property name="text"&gt;</_xml_version_1_0_encoding_UTF_8_>
+  </row>
+  <row>
+    <_xml_version_1_0_encoding_UTF_8_>&lt;string&gt;10&lt;/string&gt;</_xml_version_1_0_encoding_UTF_8_>
+  </row>
+  <row>
+    <_xml_version_1_0_encoding_UTF_8_>&lt;/property&gt;</_xml_version_1_0_encoding_UTF_8_>
+  </row>
+  <row>
+    <_xml_version_1_0_encoding_UTF_8_>&lt;property name="maximumWidth"&gt;</_xml_version_1_0_encoding_UTF_8_>
+  </row>
+  <row>
+    <_xml_version_1_0_encoding_UTF_8_>&lt;number&gt;80&lt;/number&gt;</_xml_version_1_0_encoding_UTF_8_>
+  </row>
+  <row>
+    <_xml_version_1_0_encoding_UTF_8_>&lt;/property&gt;</_xml_version_1_0_encoding_UTF_8_>
+  </row>
+  <row>
+    <_xml_version_1_0_encoding_UTF_8_>&lt;/widget&gt;</_xml_version_1_0_encoding_UTF_8_>
+  </row>
+  <row>
+    <_xml_version_1_0_encoding_UTF_8_>&lt;/item&gt;</_xml_version_1_0_encoding_UTF_8_>
+  </row>
+  <row>
+    <_xml_version_1_0_encoding_UTF_8_>&lt;item&gt;</_xml_version_1_0_encoding_UTF_8_>
+  </row>
+  <row>
+    <_xml_version_1_0_encoding_UTF_8_>&lt;widget class="QPushButton" name="pushButton_plot"&gt;</_xml_version_1_0_encoding_UTF_8_>
+  </row>
+  <row>
+    <_xml_version_1_0_encoding_UTF_8_>&lt;property name="text"&gt;</_xml_version_1_0_encoding_UTF_8_>
+  </row>
+  <row>
+    <_xml_version_1_0_encoding_UTF_8_>&lt;string&gt;Построить&lt;/string&gt;</_xml_version_1_0_encoding_UTF_8_>
+  </row>
+  <row>
+    <_xml_version_1_0_encoding_UTF_8_>&lt;/property&gt;</_xml_version_1_0_encoding_UTF_8_>
+  </row>
+  <row>
+    <_xml_version_1_0_encoding_UTF_8_>&lt;/widget&gt;</_xml_version_1_0_encoding_UTF_8_>
+  </row>
+  <row>
+    <_xml_version_1_0_encoding_UTF_8_>&lt;/item&gt;</_xml_version_1_0_encoding_UTF_8_>
+  </row>
+  <row>
+    <_xml_version_1_0_encoding_UTF_8_>&lt;/layout&gt;</_xml_version_1_0_encoding_UTF_8_>
+  </row>
+  <row>
+    <_xml_version_1_0_encoding_UTF_8_>&lt;/item&gt;</_xml_version_1_0_encoding_UTF_8_>
+  </row>
+  <row>
+    <_xml_version_1_0_encoding_UTF_8_>&lt;item&gt;</_xml_version_1_0_encoding_UTF_8_>
+  </row>
+  <row>
+    <_xml_version_1_0_encoding_UTF_8_>&lt;widget class="QWidget" name="widget_graph" native="true"&gt;</_xml_version_1_0_encoding_UTF_8_>
+  </row>
+  <row>
+    <_xml_version_1_0_encoding_UTF_8_>&lt;customwidget&gt;</_xml_version_1_0_encoding_UTF_8_>
+  </row>
+  <row>
+    <_xml_version_1_0_encoding_UTF_8_>&lt;class&gt;PlotWidget&lt;/class&gt;</_xml_version_1_0_encoding_UTF_8_>
+  </row>
+  <row>
+    <_xml_version_1_0_encoding_UTF_8_>&lt;extends&gt;QWidget&lt;/extends&gt;</_xml_version_1_0_encoding_UTF_8_>
+  </row>
+  <row>
+    <_xml_version_1_0_encoding_UTF_8_>&lt;header&gt;pyqtgraph&lt;/header&gt;</_xml_version_1_0_encoding_UTF_8_>
+  </row>
+  <row>
+    <_xml_version_1_0_encoding_UTF_8_>&lt;/customwidget&gt;</_xml_version_1_0_encoding_UTF_8_>
+  </row>
+  <row>
+    <_xml_version_1_0_encoding_UTF_8_>&lt;/widget&gt;</_xml_version_1_0_encoding_UTF_8_>
+  </row>
+  <row>
+    <_xml_version_1_0_encoding_UTF_8_>&lt;/item&gt;</_xml_version_1_0_encoding_UTF_8_>
+  </row>
+  <row>
+    <_xml_version_1_0_encoding_UTF_8_>&lt;/layout&gt;</_xml_version_1_0_encoding_UTF_8_>
+  </row>
+  <row>
+    <_xml_version_1_0_encoding_UTF_8_>&lt;/widget&gt;</_xml_version_1_0_encoding_UTF_8_>
+  </row>
+  <row>
+    <_xml_version_1_0_encoding_UTF_8_>&lt;/widget&gt;</_xml_version_1_0_encoding_UTF_8_>
+  </row>
+  <row>
+    <_xml_version_1_0_encoding_UTF_8_>&lt;resources/&gt;</_xml_version_1_0_encoding_UTF_8_>
+  </row>
+  <row>
+    <_xml_version_1_0_encoding_UTF_8_>&lt;connections/&gt;</_xml_version_1_0_encoding_UTF_8_>
+  </row>
+  <row>
+    <_xml_version_1_0_encoding_UTF_8_>&lt;/ui&gt;</_xml_version_1_0_encoding_UTF_8_>
+  </row>
+</root>
